@@ -45,7 +45,7 @@
     "@vitejs/plugin-react": "^6.0.2",
     "autoprefixer": "^10.4.21",
     "cypress": "^15.16.0",
-    "jsdom": "^26.0.0",
+    "jsdom": "^31.3.0",
     "postcss": "^8.5.10",
     "typescript": "5.8.2",
     "vitest": "^4.1.0"
